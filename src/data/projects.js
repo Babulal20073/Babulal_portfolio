@@ -86,7 +86,7 @@ export const education = [
   {
     school: 'Lovely Professional University',
     degree: 'B.Tech, Computer Science and Engineering',
-    detail: 'CGPA 9.08',
+    detail: 'CGPA 8.9',
     location: 'Phagwara, Punjab',
     year: '2023 - Present',
   },
